@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <radialGradient id="fireBg" cx="62%" cy="48%" r="72%">
+      <stop offset="0%" stop-color="#FFE066"/>
+      <stop offset="28%" stop-color="#FF7B1C"/>
+      <stop offset="65%" stop-color="#9A1B1E"/>
+      <stop offset="100%" stop-color="#190814"/>
+    </radialGradient>
+    <radialGradient id="flameCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="35%" stop-color="#FFE875"/>
+      <stop offset="75%" stop-color="#FF6D00" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#FF3D00" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dragonWing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A7A76"/>
+      <stop offset="100%" stop-color="#092E33"/>
+    </linearGradient>
+    <linearGradient id="dragonBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF9E2C"/>
+      <stop offset="55%" stop-color="#E54B18"/>
+      <stop offset="100%" stop-color="#8A1A0E"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#fireBg)"/>
+  <!-- Cosmos Holo Stars -->
+  <g fill="#FFF5C0" opacity="0.65">
+    <circle cx="44" cy="36" r="2.2"/><circle cx="96" cy="24" r="1.4"/><circle cx="152" cy="54" r="2.6"/>
+    <circle cx="328" cy="32" r="2"/><circle cx="366" cy="82" r="1.6"/><circle cx="38" cy="144" r="1.8"/>
+    <circle cx="354" cy="212" r="2.4"/><circle cx="62" cy="256" r="1.5"/><circle cx="290" cy="264" r="2"/>
+    <path d="M84 62 L86 68 L92 70 L86 72 L84 78 L82 72 L76 70 L82 68 Z"/>
+    <path d="M312 64 L314 70 L320 72 L314 74 L312 80 L310 74 L304 72 L310 70 Z"/>
+  </g>
+  <!-- Sweeping Flames -->
+  <circle cx="295" cy="130" r="95" fill="url(#flameCore)"/>
+  <path d="M185 110 C225 90, 265 72, 345 94 C315 112, 355 128, 392 122 C355 152, 320 156, 376 182 C315 186, 265 162, 200 132 Z" fill="#FFB703" opacity="0.88"/>
+  <path d="M192 114 C235 102, 278 96, 338 112 C304 126, 336 142, 362 146 C310 156, 265 144, 198 124 Z" fill="#FFF3B0" opacity="0.92"/>
+  <!-- Wings -->
+  <path d="M148 128 C108 58, 52 38, 20 56 C48 82, 46 112, 30 138 C68 128, 92 142, 114 166 Z" fill="url(#dragonWing)" stroke="#FF9B3D" stroke-width="3"/>
+  <path d="M180 118 C186 58, 224 30, 266 36 C248 64, 246 92, 260 112 C226 112, 204 122, 190 136 Z" fill="url(#dragonWing)" stroke="#FF9B3D" stroke-width="3"/>
+  <!-- Tail Flame -->
+  <path d="M126 238 C76 248, 44 226, 38 192 C48 206, 68 214, 108 214" fill="none" stroke="#E54B18" stroke-width="14" stroke-linecap="round"/>
+  <path d="M36 196 C22 170, 32 140, 48 134 C46 154, 62 160, 56 188 C52 198, 40 202, 36 196 Z" fill="#FFDD4A"/>
+  <!-- Dragon Body & Head -->
+  <path d="M140 120 C124 148, 108 192, 122 238 C144 268, 196 266, 214 234 C228 202, 204 152, 182 126 Z" fill="url(#dragonBody)"/>
+  <path d="M150 156 C140 184, 140 222, 158 242 C178 250, 196 236, 198 208 C196 178, 178 156, 150 156 Z" fill="#FFE19C"/>
+  <!-- Neck & Fierce Head -->
+  <path d="M146 130 C138 102, 146 72, 168 62 C188 54, 210 66, 216 82 C202 88, 194 98, 212 108 C194 116, 178 118, 172 132 Z" fill="url(#dragonBody)"/>
+  <polygon points="154,66 136,42 162,56" fill="#D94414"/>
+  <polygon points="174,60 176,34 186,58" fill="#D94414"/>
+  <circle cx="182" cy="78" r="4" fill="#FFF9D6"/>
+  <circle cx="183" cy="78" r="2" fill="#141413"/>
+  <!-- Floating Embers -->
+  <g fill="#FFE066">
+    <circle cx="242" cy="82" r="3"/><circle cx="282" cy="176" r="2.5"/><circle cx="332" cy="196" r="3.2"/>
+    <circle cx="222" cy="212" r="2"/><circle cx="110" cy="102" r="2.5"/><circle cx="72" cy="178" r="2"/>
+  </g>
+</svg>

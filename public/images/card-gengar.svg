@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <radialGradient id="phantomMist" cx="50%" cy="55%" r="72%">
+      <stop offset="0%" stop-color="#9333EA"/>
+      <stop offset="48%" stop-color="#3B0764"/>
+      <stop offset="100%" stop-color="#0F051D"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#phantomMist)"/>
+  <!-- Mansion Arches & Lanterns -->
+  <path d="M0 300 L0 40 L72 40 C98 110, 98 220, 72 300 Z" fill="#17082B"/>
+  <path d="M400 300 L400 40 L328 40 C302 110, 302 220, 328 300 Z" fill="#17082B"/>
+  <g>
+    <line x1="78" y1="0" x2="78" y2="66" stroke="#F59E0B" stroke-width="2"/>
+    <ellipse cx="78" cy="82" rx="14" ry="18" fill="#F97316"/>
+    <ellipse cx="78" cy="82" rx="7" ry="11" fill="#FEF08A"/>
+    <line x1="322" y1="0" x2="322" y2="66" stroke="#F59E0B" stroke-width="2"/>
+    <ellipse cx="322" cy="82" rx="14" ry="18" fill="#F97316"/>
+    <ellipse cx="322" cy="82" rx="7" ry="11" fill="#FEF08A"/>
+  </g>
+  <!-- Swirling Ectoplasm Fog -->
+  <ellipse cx="200" cy="244" rx="150" ry="34" fill="#C084FC" opacity="0.22"/>
+  <ellipse cx="200" cy="256" rx="110" ry="22" fill="#E879F9" opacity="0.18"/>
+  <!-- Shadow Phantom -->
+  <g transform="translate(118, 62)">
+    <!-- Spiky Silhouette -->
+    <path d="M82 22 L96 2 L106 24 L132 14 L124 44 C144 68, 152 108, 134 142 L120 174 L100 156 L82 174 L64 156 L44 174 L30 142 C12 108, 20 68, 40 44 L32 14 L58 24 L68 2 Z" fill="#4C1D95" stroke="#A855F7" stroke-width="2.5"/>
+    <!-- Glowing Ruby Eyes -->
+    <path d="M42 78 L72 94 L46 102 Z" fill="#EF4444"/>
+    <path d="M122 78 L92 94 L118 102 Z" fill="#EF4444"/>
+    <circle cx="54" cy="92" r="2.5" fill="#FFF"/>
+    <circle cx="110" cy="92" r="2.5" fill="#FFF"/>
+    <!-- Iconic Wide Grin -->
+    <path d="M40 118 Q82 152 124 118 Q82 134 40 118 Z" fill="#F8FAFC"/>
+    <line x1="56" y1="123" x2="56" y2="136" stroke="#3B0764" stroke-width="2"/>
+    <line x1="72" y1="126" x2="72" y2="139" stroke="#3B0764" stroke-width="2"/>
+    <line x1="92" y1="126" x2="92" y2="139" stroke="#3B0764" stroke-width="2"/>
+    <line x1="108" y1="123" x2="108" y2="136" stroke="#3B0764" stroke-width="2"/>
+  </g>
+  <!-- Will-o-Wisps -->
+  <g fill="#E879F9" opacity="0.85">
+    <circle cx="96" cy="186" r="5"/><circle cx="304" cy="172" r="6"/><circle cx="122" cy="52" r="3.5"/>
+  </g>
+</svg>

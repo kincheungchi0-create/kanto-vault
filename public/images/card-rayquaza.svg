@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="skyStrat" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064E3B"/>
+      <stop offset="48%" stop-color="#047857"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="sunCloud" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#skyStrat)"/>
+  <!-- Sunlit Cumulus Clouds -->
+  <g fill="url(#sunCloud)" opacity="0.45">
+    <circle cx="84" cy="248" r="56"/><circle cx="154" cy="256" r="64"/><circle cx="240" cy="260" r="58"/><circle cx="326" cy="248" r="62"/>
+  </g>
+  <!-- Orbital Rings -->
+  <ellipse cx="200" cy="146" rx="156" ry="52" fill="none" stroke="#FBBF24" stroke-width="2" opacity="0.45" transform="rotate(-18 200 146)"/>
+  <!-- Coiling Sky Serpent -->
+  <path d="M52 208 C92 146, 146 218, 198 152 C242 96, 286 154, 336 92" fill="none" stroke="#10B981" stroke-width="28" stroke-linecap="round"/>
+  <path d="M52 208 C92 146, 146 218, 198 152 C242 96, 286 154, 336 92" fill="none" stroke="#065F46" stroke-width="28" stroke-dasharray="14 18" stroke-linecap="round"/>
+  <!-- Golden Pattern Rings -->
+  <g fill="none" stroke="#FCD34D" stroke-width="3">
+    <circle cx="120" cy="176" r="10"/><circle cx="212" cy="138" r="10"/><circle cx="292" cy="122" r="10"/>
+  </g>
+  <!-- Serpent Head & Fins -->
+  <g transform="translate(302, 56)">
+    <polygon points="22,32 58,18 46,42" fill="#10B981" stroke="#FBBF24" stroke-width="1.5"/>
+    <polygon points="8,14 28,-6 24,22" fill="#10B981" stroke="#FBBF24" stroke-width="1.5"/>
+    <path d="M0 30 L34 18 L52 34 L24 44 Z" fill="#059669"/>
+    <circle cx="26" cy="28" r="3" fill="#FEF08A"/>
+  </g>
+  <!-- Lightning Aura -->
+  <polyline points="82,78 106,62 96,86 122,72" fill="none" stroke="#FDE047" stroke-width="2.5" stroke-linecap="round"/>
+  <polyline points="274,208 298,192 288,216 314,202" fill="none" stroke="#FDE047" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

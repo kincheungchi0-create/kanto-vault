@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <radialGradient id="hydroBg" cx="50%" cy="45%" r="72%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="48%" stop-color="#0369A1"/>
+      <stop offset="100%" stop-color="#082F49"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#hydroBg)"/>
+  <!-- Swirling Hydro Vortex -->
+  <g fill="none" stroke="#BAE6FD" opacity="0.35">
+    <circle cx="200" cy="150" r="118" stroke-width="8" stroke-dasharray="48 24"/>
+    <circle cx="200" cy="150" r="90" stroke-width="5" stroke-dasharray="32 18"/>
+  </g>
+  <!-- Hydro Cannon Blasts -->
+  <path d="M142 104 L26 52 L44 88 L140 120 Z" fill="#E0F2FE" opacity="0.88"/>
+  <path d="M258 104 L374 52 L356 88 L260 120 Z" fill="#E0F2FE" opacity="0.88"/>
+  <!-- Shell & Armored Cannons -->
+  <rect x="134" y="84" width="22" height="44" rx="6" fill="#94A3B8" transform="rotate(-32 145 106)"/>
+  <rect x="244" y="84" width="22" height="44" rx="6" fill="#94A3B8" transform="rotate(32 255 106)"/>
+  <ellipse cx="200" cy="166" rx="70" ry="76" fill="#92400E" stroke="#FDE68A" stroke-width="5"/>
+  <ellipse cx="200" cy="176" rx="50" ry="56" fill="#FEF3C7"/>
+  <!-- Head -->
+  <circle cx="200" cy="112" r="34" fill="#2563EB"/>
+  <polygon points="172,98 164,74 184,90" fill="#2563EB"/>
+  <polygon points="228,98 236,74 216,90" fill="#2563EB"/>
+  <circle cx="186" cy="108" r="4" fill="#FFF"/>
+  <circle cx="186" cy="108" r="2" fill="#141413"/>
+  <circle cx="214" cy="108" r="4" fill="#FFF"/>
+  <circle cx="214" cy="108" r="2" fill="#141413"/>
+  <!-- Water Droplets -->
+  <g fill="#E0F2FE" opacity="0.8">
+    <circle cx="84" cy="166" r="5"/><circle cx="322" cy="168" r="6"/><circle cx="122" cy="242" r="4"/><circle cx="278" cy="244" r="4"/>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="abyssSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0A1931"/>
+      <stop offset="55%" stop-color="#15437D"/>
+      <stop offset="100%" stop-color="#0A2246"/>
+    </linearGradient>
+    <linearGradient id="silverWing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#abyssSky)"/>
+  <!-- Moonlight Shafts -->
+  <polygon points="170,0 245,0 320,300 95,300" fill="#BAE6FD" opacity="0.14"/>
+  <circle cx="208" cy="54" r="28" fill="#E0F2FE" opacity="0.85"/>
+  <!-- Ocean Guardian Silhouette -->
+  <g transform="translate(88, 52)">
+    <!-- Massive Sweeping Wings -->
+    <path d="M98 92 C64 42, 18 22, -28 36 C-4 64, 16 94, 48 118 Z" fill="url(#silverWing)"/>
+    <path d="M126 88 C168 38, 218 20, 268 34 C242 62, 218 92, 178 118 Z" fill="url(#silverWing)"/>
+    <!-- Back Plates -->
+    <polygon points="104,76 112,56 122,76" fill="#1E3A8A"/>
+    <polygon points="102,96 112,80 124,96" fill="#1E3A8A"/>
+    <!-- Body & Neck -->
+    <path d="M96 90 C84 128, 86 168, 114 188 C142 168, 144 128, 130 90 Z" fill="url(#silverWing)"/>
+    <path d="M104 106 C100 132, 102 158, 114 172 C126 158, 128 132, 124 106 Z" fill="#2563EB"/>
+    <!-- Head & Eye Crest -->
+    <path d="M104 92 C98 62, 104 38, 118 30 C130 38, 134 62, 124 92 Z" fill="#F8FAFC"/>
+    <path d="M108 42 L98 32 L114 40 Z" fill="#1E3A8A"/>
+    <path d="M120 42 L130 32 L118 40 Z" fill="#1E3A8A"/>
+    <circle cx="110" cy="48" r="2" fill="#0F172A"/>
+    <circle cx="120" cy="48" r="2" fill="#0F172A"/>
+  </g>
+  <!-- Crashing Storm Waves -->
+  <path d="M0 228 C58 196, 112 248, 178 214 C236 186, 294 244, 400 206 L400 300 L0 300 Z" fill="#0E3A6B"/>
+  <path d="M0 248 C68 222, 138 268, 214 236 C284 206, 336 256, 400 232 L400 300 L0 300 Z" fill="#092547"/>
+  <path d="M18 226 C56 206, 86 226, 112 232" fill="none" stroke="#E0F2FE" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <path d="M224 218 C258 202, 296 224, 326 226" fill="none" stroke="#E0F2FE" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="box151" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#991B1B"/>
+      <stop offset="52%" stop-color="#DC2626"/>
+      <stop offset="100%" stop-color="#450A0A"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="#181414"/>
+  <!-- Box Top & Side -->
+  <polygon points="84,78 276,52 332,96 140,126" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <polygon points="84,78 140,126 140,250 84,202" fill="url(#box151)" stroke="#FCA5A5" stroke-width="1.5"/>
+  <polygon points="140,126 332,96 332,222 140,250" fill="url(#box151)" stroke="#FECACA" stroke-width="1.5"/>
+  <!-- Emblem Circle -->
+  <circle cx="236" cy="160" r="34" fill="#FFFFFF" stroke="#141413" stroke-width="3"/>
+  <path d="M202 160 A34 34 0 0 1 270 160 Z" fill="#E11D48" stroke="#141413" stroke-width="3"/>
+  <circle cx="236" cy="160" r="9" fill="#FFFFFF" stroke="#141413" stroke-width="3"/>
+  <!-- Wrap Shimmer -->
+  <line x1="164" y1="126" x2="196" y2="240" stroke="#FFFFFF" stroke-width="4" opacity="0.24"/>
+  <text x="236" y="216" text-anchor="middle" fill="#FEF2F2" font-family="monospace" font-size="14" font-weight="bold" letter-spacing="2">SV2a · 151 JAPANESE</text>
+</svg>

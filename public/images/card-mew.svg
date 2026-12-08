@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <radialGradient id="prismBg" cx="50%" cy="46%" r="75%">
+      <stop offset="0%" stop-color="#FDF2F8"/>
+      <stop offset="35%" stop-color="#F472B6"/>
+      <stop offset="72%" stop-color="#7E22CE"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </radialGradient>
+    <radialGradient id="psiOrb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#FBCFE8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#prismBg)"/>
+  <!-- Rainbow Light Beams -->
+  <polygon points="100,0 185,0 280,300 130,300" fill="#FDE68A" opacity="0.16"/>
+  <polygon points="220,0 290,0 375,300 265,300" fill="#A5F3FC" opacity="0.14"/>
+  <!-- Ancient Temple Pillars -->
+  <rect x="26" y="120" width="38" height="180" fill="#312E81" opacity="0.65"/>
+  <rect x="336" y="138" width="40" height="162" fill="#312E81" opacity="0.65"/>
+  <!-- Psychic Aura Orb -->
+  <circle cx="204" cy="146" r="88" fill="url(#psiOrb)"/>
+  <circle cx="204" cy="146" r="64" fill="none" stroke="#F9A8D4" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <!-- Psychic Sprite -->
+  <g transform="translate(142, 84)">
+    <!-- Long Whipping Tail -->
+    <path d="M74 96 C116 92, 134 52, 114 28 C98 14, 118 -4, 134 10" fill="none" stroke="#F472B6" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="136" cy="12" rx="7" ry="5" fill="#F472B6"/>
+    <!-- Floating Body -->
+    <ellipse cx="64" cy="78" rx="18" ry="24" fill="#FBCFE8" stroke="#EC4899" stroke-width="1.8" transform="rotate(-14 64 78)"/>
+    <!-- Feet & Paws -->
+    <ellipse cx="48" cy="108" rx="8" ry="13" fill="#FBCFE8" transform="rotate(24 48 108)"/>
+    <ellipse cx="76" cy="110" rx="8" ry="13" fill="#FBCFE8" transform="rotate(-18 76 110)"/>
+    <!-- Head & Ears -->
+    <circle cx="56" cy="46" r="18" fill="#FBCFE8"/>
+    <polygon points="40,34 32,16 50,28" fill="#FBCFE8"/>
+    <polygon points="64,30 74,14 76,34" fill="#FBCFE8"/>
+    <!-- Sapphire Eyes -->
+    <ellipse cx="49" cy="46" rx="3.2" ry="5" fill="#2563EB"/>
+    <circle cx="49" cy="44" r="1.2" fill="#FFF"/>
+    <ellipse cx="63" cy="46" rx="3.2" ry="5" fill="#2563EB"/>
+    <circle cx="63" cy="44" r="1.2" fill="#FFF"/>
+  </g>
+  <!-- Cherry Blossom Petals -->
+  <g fill="#FDE8F3" opacity="0.85">
+    <ellipse cx="76" cy="64" rx="5" ry="2.8" transform="rotate(25 76 64)"/>
+    <ellipse cx="312" cy="78" rx="5" ry="2.8" transform="rotate(-30 312 78)"/>
+    <ellipse cx="114" cy="222" rx="4.5" ry="2.5" transform="rotate(40 114 222)"/>
+    <ellipse cx="298" cy="216" rx="5" ry="3" transform="rotate(-20 298 216)"/>
+  </g>
+</svg>

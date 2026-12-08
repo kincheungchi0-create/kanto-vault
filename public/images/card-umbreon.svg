@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <radialGradient id="moonSky" cx="56%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#2D5A9E"/>
+      <stop offset="45%" stop-color="#12214A"/>
+      <stop offset="100%" stop-color="#070B1A"/>
+    </radialGradient>
+    <radialGradient id="fullMoon" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFDF0"/>
+      <stop offset="65%" stop-color="#F7E396"/>
+      <stop offset="100%" stop-color="#D9A83B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#moonSky)"/>
+  <!-- Swirling Starry Sky Strokes -->
+  <g fill="none" stroke="#4F83D1" stroke-linecap="round" opacity="0.35">
+    <path d="M18 42 C58 24, 98 52, 134 38" stroke-width="5"/>
+    <path d="M24 62 C68 46, 110 74, 148 56" stroke-width="3"/>
+    <path d="M276 48 C312 32, 348 58, 384 44" stroke-width="5"/>
+    <path d="M286 72 C320 58, 356 80, 388 68" stroke-width="3"/>
+    <circle cx="226" cy="94" r="78" stroke-width="2" stroke-dasharray="14 10"/>
+    <circle cx="226" cy="94" r="96" stroke-width="1.5" stroke-dasharray="10 14"/>
+  </g>
+  <!-- Luminous Full Moon -->
+  <circle cx="226" cy="94" r="72" fill="url(#fullMoon)" opacity="0.45"/>
+  <circle cx="226" cy="94" r="46" fill="#FFF7D1"/>
+  <circle cx="212" cy="84" r="9" fill="#EFE09D" opacity="0.6"/>
+  <circle cx="242" cy="108" r="12" fill="#EFE09D" opacity="0.5"/>
+  <!-- Rooftops & Tower Silhouette -->
+  <polygon points="0,300 0,218 48,186 96,216 96,300" fill="#0B1022"/>
+  <polygon points="82,300 82,232 142,202 204,232 204,300" fill="#101833"/>
+  <polygon points="188,300 188,182 226,142 264,182 264,300" fill="#090D1C"/>
+  <polygon points="256,300 256,222 318,192 386,224 400,218 400,300" fill="#0C1329"/>
+  <!-- Warm Glowing Windows -->
+  <g fill="#F5C451" opacity="0.85">
+    <rect x="42" y="232" width="10" height="16" rx="2"/>
+    <rect x="134" y="246" width="12" height="18" rx="2"/>
+    <rect x="308" y="238" width="10" height="16" rx="2"/>
+    <rect x="330" y="238" width="10" height="16" rx="2"/>
+  </g>
+  <!-- Moon Fox Perched on Tower Reaching Up -->
+  <g transform="translate(172, 92)">
+    <!-- Tail -->
+    <path d="M36 68 C66 58, 76 34, 62 18 C52 24, 48 44, 34 56 Z" fill="#11131D" stroke="#F7D046" stroke-width="2"/>
+    <!-- Body -->
+    <path d="M20 72 C22 50, 38 42, 48 56 C52 66, 46 82, 20 82 Z" fill="#11131D"/>
+    <!-- Raised Paw -->
+    <path d="M42 50 C52 38, 60 28, 66 22" stroke="#11131D" stroke-width="6" stroke-linecap="round"/>
+    <!-- Head & Ears -->
+    <circle cx="38" cy="40" r="11" fill="#11131D"/>
+    <path d="M32 32 C22 14, 20 4, 28 2 C34 10, 36 22, 38 30 Z" fill="#11131D"/>
+    <path d="M40 31 C46 12, 54 4, 58 6 C54 18, 48 26, 44 33 Z" fill="#11131D"/>
+    <!-- Glowing Golden Rings & Crimson Eye -->
+    <ellipse cx="28" cy="14" rx="4" ry="2.2" fill="none" stroke="#FFD646" stroke-width="1.8" transform="rotate(-20 28 14)"/>
+    <circle cx="38" cy="34" r="3" fill="none" stroke="#FFD646" stroke-width="1.6"/>
+    <circle cx="32" cy="64" r="4.5" fill="none" stroke="#FFD646" stroke-width="2"/>
+    <circle cx="43" cy="39" r="2.2" fill="#EF4444"/>
+  </g>
+  <!-- Stars -->
+  <g fill="#FFF5CC">
+    <circle cx="46" cy="34" r="2"/><circle cx="110" cy="48" r="1.5"/><circle cx="342" cy="36" r="2.2"/>
+    <circle cx="312" cy="96" r="1.6"/><circle cx="72" cy="118" r="2"/>
+  </g>
+</svg>

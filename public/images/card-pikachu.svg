@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <radialGradient id="forestSun" cx="35%" cy="22%" r="75%">
+      <stop offset="0%" stop-color="#FFF4B8"/>
+      <stop offset="35%" stop-color="#8FD16A"/>
+      <stop offset="78%" stop-color="#286B3E"/>
+      <stop offset="100%" stop-color="#113322"/>
+    </radialGradient>
+    <linearGradient id="voltBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE84D"/>
+      <stop offset="100%" stop-color="#F2A900"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#forestSun)"/>
+  <!-- Sunbeams -->
+  <polygon points="80,0 160,0 245,300 120,300" fill="#FFF8CC" opacity="0.14"/>
+  <polygon points="180,0 230,0 340,300 265,300" fill="#FFF8CC" opacity="0.1"/>
+  <!-- Woodland Leaves & Branch -->
+  <ellipse cx="64" cy="242" rx="78" ry="44" fill="#184C2C" opacity="0.7"/>
+  <ellipse cx="342" cy="252" rx="88" ry="48" fill="#154025" opacity="0.75"/>
+  <path d="M0 248 C96 226, 210 212, 400 238 L400 266 C220 242, 100 256, 0 278 Z" fill="#5E3A1E"/>
+  <!-- Electric Mouse Silhouette -->
+  <g transform="translate(132, 74)">
+    <!-- Lightning Tail -->
+    <polygon points="88,118 118,98 110,82 146,56 124,26 154,18 138,70 122,74 130,96 96,126" fill="#FFD426" stroke="#8C4A00" stroke-width="2"/>
+    <!-- Body -->
+    <ellipse cx="64" cy="112" rx="34" ry="42" fill="url(#voltBody)"/>
+    <ellipse cx="64" cy="118" rx="22" ry="26" fill="#FFF3A1" opacity="0.5"/>
+    <!-- Head & Ears -->
+    <circle cx="62" cy="64" r="30" fill="url(#voltBody)"/>
+    <path d="M40 44 C26 20, 22 4, 30 2 C40 12, 48 28, 52 40 Z" fill="#FFD426"/>
+    <path d="M28 14 C24 6, 26 2, 30 2 C34 6, 37 12, 39 16 Z" fill="#181818"/>
+    <path d="M74 38 C86 16, 98 4, 104 8 C98 22, 90 34, 82 44 Z" fill="#FFD426"/>
+    <path d="M96 14 C100 8, 103 6, 104 8 C102 14, 98 18, 94 20 Z" fill="#181818"/>
+    <!-- Eyes & Cheeks -->
+    <circle cx="50" cy="60" r="4.5" fill="#141413"/>
+    <circle cx="51.5" cy="58.5" r="1.5" fill="#FFFFFF"/>
+    <circle cx="72" cy="60" r="4.5" fill="#141413"/>
+    <circle cx="73.5" cy="58.5" r="1.5" fill="#FFFFFF"/>
+    <circle cx="40" cy="70" r="6.5" fill="#E63928"/>
+    <circle cx="82" cy="70" r="6.5" fill="#E63928"/>
+    <path d="M56 70 Q61 75 66 70" fill="none" stroke="#141413" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <!-- Crackling Golden Sparks -->
+  <g fill="none" stroke="#FFF475" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="92,140 112,126 106,144 128,132"/>
+    <polyline points="268,128 292,114 282,134 308,122"/>
+  </g>
+  <g fill="#FFF9B0">
+    <circle cx="104" cy="96" r="3"/><circle cx="294" cy="92" r="2.5"/><circle cx="322" cy="158" r="2"/>
+  </g>
+</svg>
